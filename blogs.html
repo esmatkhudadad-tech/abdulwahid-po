@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>AbdulWahid Maqsudy</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="index.html">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="about.html">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="skills.html">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="services.html">Services</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a href="blogs.html">Blogs</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600"><a href="contact.html">Contact Us</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="">Home</a>
+                <a href="">About</a>
+                <a href="">Skills</a>
+                <a href="">Services</a>
+                <a href="">Blogs</a>
+                <a href="">Contact Us</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ====== BLOG SECTION ====== -->
+<section class="blogs" id="blogs">
+  <div class="blogs-container">
+    <h2 data-aos="fade-up" data-aos-duration="1000">My <span>Blogs</span></h2>
+
+    <div class="blog-boxes">
+
+      <div class="blog-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="blog1.jpg" alt="Blog 1">
+        <div class="blog-content">
+          <h3>How to Build a Responsive Website</h3>
+          <p>Learn the basic steps of creating a modern, mobile-friendly website using HTML, CSS, and JavaScript.</p>
+          <a href="#" class="read-more">Read More →</a>
+        </div>
+      </div>
+
+      <div class="blog-card" data-aos="fade-up" data-aos-delay="400">
+        <img src="blog2.jpg" alt="Blog 2">
+        <div class="blog-content">
+          <h3>Top 5 Tips for Better Web Design</h3>
+          <p>Discover the best web design practices that make your site look professional and user-friendly.</p>
+          <a href="#" class="read-more">Read More →</a>
+        </div>
+      </div>
+
+      <div class="blog-card" data-aos="fade-up" data-aos-delay="600">
+        <img src="blog3.png" alt="Blog 3">
+        <div class="blog-content">
+          <h3>Getting Started with React</h3>
+          <p>An introduction to React.js — learn why it’s one of the most popular frameworks for web developers today.</p>
+          <a href="#" class="read-more">Read More →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+ <button id="theme-toggle" style="position: fixed; bottom: 20px; right: 20px; background: rgb(109,67,0); color: white; border: none; padding: 10px 15px; border-radius: 10px; cursor: pointer;">
+  🌙 Dark Mode
+</button>
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+        <script>
+          AOS.init({offset:0});
+        </script>
+<script>
+            function hamburg(){
+                const navbar = document.querySelector(".dropdown")
+                navbar.style.transform = "translateY(0px)"
+            }
+            function cancel(){
+                const navbar = document.querySelector(".dropdown")
+                navbar.style.transform = "translateY(-500px)"
+            }
+            const toggleBtn = document.getElementById('theme-toggle');
+  toggleBtn.onclick = function() {
+    document.body.classList.toggle('dark');
+    toggleBtn.textContent = document.body.classList.contains('dark') ? '☀️ Light Mode' : '🌙 Dark Mode';
+  };
+        </script>
+</body>
+</html>
